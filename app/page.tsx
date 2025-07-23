@@ -478,9 +478,9 @@ export default function SortingVisualizer() {
 
   const getBarColor = (element: ArrayElement) => {
     if (element.isSorted) return "bg-white shadow-lg"
-    if (element.isPivot) return "bg-gradient-to-t from-gray-200 to-white border-2 border-gray-300"
-    if (element.isSwapping) return "bg-gradient-to-t from-gray-700 to-gray-500 shadow-md"
-    if (element.isComparing) return "bg-gradient-to-t from-gray-500 to-gray-300 border border-gray-400"
+    if (element.isPivot) return "bg-gradient-to-t from-blue-500 to-white border-2 border-blue-500"
+    if (element.isSwapping) return "bg-gradient-to-t from-red-700 to-red-400 shadow-md"
+    if (element.isComparing) return "bg-gradient-to-t from-green-500 to-green-300 border border-gray-400"
     return "bg-gradient-to-t from-gray-900 to-gray-700"
   }
 
@@ -620,15 +620,15 @@ export default function SortingVisualizer() {
                 <span className="text-sm text-gray-300">Unsorted</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-gradient-to-t from-gray-500 to-gray-300 rounded border border-gray-400"></div>
+                <div className="w-4 h-4 bg-gradient-to-t from-green-500 to-green-300 rounded border border-gray-400"></div>
                 <span className="text-sm text-gray-300">Comparing</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-gradient-to-t from-gray-700 to-gray-500 rounded border border-gray-600"></div>
+                <div className="w-4 h-4 bg-gradient-to-t from-red-700 to-gray-500 rounded border border-gray-600"></div>
                 <span className="text-sm text-gray-300">Swapping</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-gradient-to-t from-gray-200 to-white rounded border-2 border-gray-300"></div>
+                <div className="w-4 h-4 bg-gradient-to-t from-blue-500 to-white rounded border-2 border-gray-300"></div>
                 <span className="text-sm text-gray-300">Pivot</span>
               </div>
               <div className="flex items-center gap-2">
